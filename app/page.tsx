@@ -1,6 +1,7 @@
 import Features from '@/components/Features';
+import Footer from '@/components/Footer';
 import Hero from '@/components/Hero';
-import TabSection from '@/components/TabSection';
+// import TabSection from '@/components/TabSection';
 
 const Home = () => {
 	return (
@@ -9,9 +10,10 @@ const Home = () => {
 				{/* hero section */}
 				<Hero />
 				{/* Tab section */}
-				<TabSection />
+				{/* <TabSection /> */}
 				{/* Features Section */}
 				<Features />
+				<Footer />
 			</main>
 		</div>
 	);

@@ -32,7 +32,7 @@ const features: Feature[] = [
 
 const Features = () => {
 	return (
-		<section className="border-t border-green-700/20 py-16">
+		<section className=" py-14">
 			<div className="container mx-auto px-4 ">
 				<div className="grid gap-12 md:grid-cols-3 my-10 mx-auto p-2">
 					{features.map(({ id, icon, title, description }) => (
